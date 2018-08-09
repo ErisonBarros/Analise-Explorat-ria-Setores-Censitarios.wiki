@@ -1,1 +1,1 @@
-Welcome to the Analise-Exploratoria-Setores-Censit-rios wiki!
+Welcome to the Analise-Exploratoria-Setores-Censitários wiki!
